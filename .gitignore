@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# Editors/IDE
+.vscode/
+.idea/
+*.swp
+
+# Node / TypeScript (for MoodMate-ts)
+node_modules/
+dist/
+*.log
+
+# Python/venv (if any)
+.venv/
+__pycache__/
+
+# C++ build artifacts (for MoodMate-cpp)
+MoodMate-cpp/build/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# MoodMate-cpp data (keep folder, ignore contents)
+MoodMate-cpp/data/*
+!MoodMate-cpp/data/.gitkeep
+
+# User-local data in home (not tracked, listed for clarity)
+# ~/.moodmate/mood_log.csv
+
+# Misc
+.env
+.env.*
+Thumbs.db
